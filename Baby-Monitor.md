@@ -131,7 +131,7 @@ With **Sound** as the source, you can choose from:
 
 For songs, choose an **Instrument**: music box, harp, glockenspiel, soft piano or kalimba. **All songs** plays one after the other, with **Shuffle** if you like. A single song repeats until the timer ends or you stop it.
 
-Songs and sounds need no internet connection and no music files. The melodies are in the public domain, and their origins are in the [song list](https://github.com/nukleuz80/ha_chatassistant/blob/beta/custom_components/chatassistant/cards/babyphone/SONGS.md).
+Songs and sounds need no internet connection and no music files. The melodies are in the public domain, and their origins are in the [song list](https://github.com/nukleuz80/ha_chatassistant/blob/main/custom_components/chatassistant/cards/babyphone/SONGS.md).
 
 ### Control it from the parent device
 
@@ -207,7 +207,7 @@ If the nursery already has a camera with sound, you do not need a tablet there. 
 - **Recipients by name.** Enter the username or display name of the Home Assistant account. This covers all stations of that account, including those added later. Without recipients, nobody has access. Each account also needs read access to the camera.
 - **Automatic startup.** The app starts with Home Assistant and reconnects by itself after an interruption. After an update, check that **Start on boot** is turned on.
 
-All options: [app guide](https://github.com/nukleuz80/ha_chatassistant/blob/beta/addon/babyphone/DOCS.md#english)
+All options: [app guide](https://github.com/nukleuz80/ha_chatassistant/blob/main/addon/babyphone/DOCS.md#english)
 
 ## What is stored?
 

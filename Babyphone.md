@@ -131,7 +131,7 @@ Bei der Quelle **Klang** stehen zur Wahl:
 
 Für die Lieder wählst du ein **Instrument**: Spieluhr, Harfe, Glockenspiel, sanftes Klavier oder Kalimba. **Alle Lieder** spielt eins nach dem anderen, auf Wunsch in **zufälliger Reihenfolge**. Ein einzelnes Lied wiederholt sich, bis der Timer endet oder du stoppst.
 
-Lieder und Klänge brauchen kein Internet und keine Musikdateien. Die Melodien sind gemeinfrei, die Herkunft steht in der [Liederliste](https://github.com/nukleuz80/ha_chatassistant/blob/beta/custom_components/chatassistant/cards/babyphone/SONGS.md).
+Lieder und Klänge brauchen kein Internet und keine Musikdateien. Die Melodien sind gemeinfrei, die Herkunft steht in der [Liederliste](https://github.com/nukleuz80/ha_chatassistant/blob/main/custom_components/chatassistant/cards/babyphone/SONGS.md).
 
 ### Vom Elterngerät steuern
 
@@ -207,7 +207,7 @@ Hast du im Kinderzimmer schon eine Kamera mit Ton, brauchst du dort kein Tablet.
 - **Empfänger per Namen.** Trage den Benutzer- oder Anzeigenamen des Home-Assistant-Kontos ein. Das gilt für alle Stationen dieses Kontos, auch für später hinzugefügte. Ohne Empfänger hat niemand Zugriff. Jedes Konto braucht außerdem Leserechte für die Kamera.
 - **Autostart.** Die App startet mit Home Assistant und verbindet sich nach einer Unterbrechung selbst wieder. Prüfe nach einem Update, ob **Beim Booten starten** eingeschaltet ist.
 
-Alle Optionen: [Anleitung der App](https://github.com/nukleuz80/ha_chatassistant/blob/beta/addon/babyphone/DOCS.md)
+Alle Optionen: [Anleitung der App](https://github.com/nukleuz80/ha_chatassistant/blob/main/addon/babyphone/DOCS.md)
 
 ## Was wird gespeichert?
 
